@@ -1,0 +1,8 @@
+<resources>
+<string name="app_name">AbbesYasmine_LSI_DevMobil_TP3</string>
+<string name="title_informations">Informations</string>
+<string name="filiere">Filière : LSI3</string>
+<string name="matiere">Matière : Développement Mobile</string>
+<string name="annee_universitaire">Année universitaire : 2025/2026</string>
+<string name="android_icon">Icône Android</string>
+</resources>
