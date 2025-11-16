@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AbbesYasmine_LSI_DevMobil_TP2" parent="android:Theme.Material.Light.NoActionBar" >
+        <item name="android:fontFamily">sans_serif</item>
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <item name="android:navigationBarColor">@color/blue_dark</item>
+    </style>
+
+</resources>
